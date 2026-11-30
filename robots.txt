@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chaveirosidnei24horas.com.br/sitemap.xml
