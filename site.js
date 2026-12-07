@@ -1,5 +1,5 @@
 (() => {
-  const productionHosts = new Set(["chaveirosidnei24horas.com.br", "www.chaveirosidnei24horas.com.br"]);
+  const productionHosts = new Set(["chaveirosidnei24horas.com.br", "www.chaveirosidnei24horas.com.br", "sidneychaveiro.netlify.app"]);
   const isProduction = productionHosts.has(window.location.hostname);
   const containerId = "GTM-K8VDPZK";
   const consentKey = "sidnei-cookie-consent";
